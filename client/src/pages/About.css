@@ -1,0 +1,49 @@
+.aboutPage {
+  margin-top: 100px;
+  margin-bottom: 150px;
+}
+
+.aboutContainer {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  width: 85%;
+  margin: auto;
+}
+
+.aboutImage img {
+  width: 500px;
+  height: 420px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.aboutContent {
+  max-width: 600px;
+}
+
+.aboutContent h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  font-weight: 700;
+}
+
+.aboutContent p {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 16px;
+  color: #555;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+  .aboutContainer {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .aboutImage img {
+    width: 100%;
+    height: auto;
+  }
+}
